@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Agro Forte e Sustentabilidade</title>
+
+<style>
+body{
+font-family: Arial, sans-serif;
+margin:0;
+padding:0;
+background:#f4f4f4;
+}
+
+header{
+background:#2e7d32;
+color:white;
+text-align:center;
+padding:30px;
+}
+
+section{
+max-width:900px;
+margin:auto;
+padding:20px;
+}
+
+.card{
+background:white;
+padding:20px;
+margin:15px 0;
+border-radius:10px;
+box-shadow:0 2px 5px rgba(0,0,0,0.1);
+}
+
+footer{
+background:#2e7d32;
+color:white;
+text-align:center;
+padding:15px;
+margin-top:20px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<h1>Agro Forte e Sustentabilidade</h1>
+<p>Produzir hoje pensando no amanhã.</p>
+</header>
+
+<section>
+
+<div class="card">
+<h2>O que é o Agro Forte?</h2>
+<p>
+O agronegócio é fundamental para a produção de alimentos,
+geração de empregos e desenvolvimento da economia brasileira.
+</p>
+</div>
+
+<div class="card">
+<h2>Sustentabilidade no Campo</h2>
+<p>
+A sustentabilidade busca produzir alimentos preservando os
+recursos naturais para as futuras gerações.
+</p>
+</div>
+
+<div class="card">
+<h2>Práticas Sustentáveis</h2>
+<ul>
+<li>Uso consciente da água</li>
+<li>Preservação do solo</li>
+<li>Redução de desperdícios</li>
+<li>Uso de tecnologias sustentáveis</li>
+</ul>
+</div>
+
+<div class="card">
+<h2>Conclusão</h2>
+<p>
+Um agro forte e sustentável contribui para a alimentação da população,
+o crescimento econômico e a preservação do meio ambiente.
+</p>
+</div>
+
+</section>
+
+<footer>
+Projeto Agrinho 2026
+</footer>
+
+</body>
+</html>
